@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Uday80-tech/DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Uday80-tech/DSA/tree/master/0189-rotate-array) |
 | [0367-valid-perfect-square](https://github.com/Uday80-tech/DSA/tree/master/0367-valid-perfect-square) |
+| [0507-perfect-number](https://github.com/Uday80-tech/DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Uday80-tech/DSA/tree/master/0509-fibonacci-number) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Uday80-tech/DSA/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Uday80-tech/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
