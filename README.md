@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Uday80-tech/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Uday80-tech/DSA/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/Uday80-tech/DSA/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Uday80-tech/DSA/tree/master/0867-transpose-matrix) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Uday80-tech/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Uday80-tech/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Uday80-tech/DSA/tree/master/0344-reverse-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Uday80-tech/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Uday80-tech/DSA/tree/master/3884-first-matching-character-from-both-ends) |
