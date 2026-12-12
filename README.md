@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Uday80-tech/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Uday80-tech/DSA/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/Uday80-tech/DSA/tree/master/0724-find-pivot-index) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Uday80-tech/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Uday80-tech/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Uday80-tech/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Uday80-tech/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1331-rank-transform-of-an-array](https://github.com/Uday80-tech/DSA/tree/master/1331-rank-transform-of-an-array) |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Uday80-tech/DSA/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Uday80-tech/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Uday80-tech/DSA/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Uday80-tech/DSA/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/Uday80-tech/DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Uday80-tech/DSA/tree/master/0509-fibonacci-number) |
@@ -80,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Uday80-tech/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Uday80-tech/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1331-rank-transform-of-an-array](https://github.com/Uday80-tech/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Uday80-tech/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -179,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Uday80-tech/DSA/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 ## Primality Test
@@ -205,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Uday80-tech/DSA/tree/master/0014-longest-common-prefix) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
