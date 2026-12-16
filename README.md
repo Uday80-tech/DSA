@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Uday80-tech/DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0283-move-zeroes) |
+| [0485-max-consecutive-ones](https://github.com/Uday80-tech/DSA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/Uday80-tech/DSA/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Uday80-tech/DSA/tree/master/0867-transpose-matrix) |
