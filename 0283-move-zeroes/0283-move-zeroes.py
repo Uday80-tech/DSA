@@ -1,15 +1,21 @@
 class Solution(object):
     def moveZeroes(self, nums):
-        n = len(nums)
-        for i in range(0,n):
-            swap = False
-            for j in range(0 ,n-i-1):
+        j = 0
+        while(j < len(nums) and nums[j] != 0):
+            j += 1
 
-                if nums[j] == 0:
-                    nums[j] , nums[j+1] = nums[j+1] ,nums[j]
-                    swap =  True
 
-            if not swap:
-                break
-        return nums
+        i = j+1
+        while(i<len(nums)):
+            if nums[i] != 0:
+                nums[j] ,nums[i] = nums[i] ,nums[j]
+                i+=1
+                j+=1
+            else:
+                i+=1
+
+
+
+        
+
         
