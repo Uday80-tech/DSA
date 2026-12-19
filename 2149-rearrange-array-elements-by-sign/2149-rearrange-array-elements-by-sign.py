@@ -1,19 +1,15 @@
 class Solution(object):
     def rearrangeArray(self, nums):
-        positive =[]
-        negitive = []
-        result =[]
-
-        for i in nums:
-            if i >=0:
-                positive.append(i)
-
+        result = [0]*len(nums)
+        i = 0
+        j = 1
+        for ele in nums:
+            if ele >= 0:
+                result[i] = ele
+                i += 2
             else:
-                negitive.append(i)
-
-        for i in range(len(positive)):
-            result.append(positive[i])
-            result.append(negitive[i])
+                result[j] = ele
+                j += 2
 
         return result
 
