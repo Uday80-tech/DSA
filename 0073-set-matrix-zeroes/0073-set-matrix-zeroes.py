@@ -2,18 +2,17 @@ class Solution(object):
     def setZeroes(self, matrix):
         r = len(matrix)
         c = len(matrix[0])
-        res = [[1 for _ in range(c)] for _ in range(r)]  
+        row = [0]*r
+        column = [0]*c 
         for i in range(r):
             for j in range(c):
                 if matrix[i][j] == 0:
-                    for k in range(r):
-                        res[k][j] = 0
+                    row[i] = 1
+                    column[j] = 1
 
-                    for k in range(c):
-                        res[i][k] = 0
         for i in range(r):
             for j in range(c):
-                if res[i][j] == 0:
+                if row[i] == 1 or column[j] == 1:
                     matrix[i][j] = 0
 
               
