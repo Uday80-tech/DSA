@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Uday80-tech/DSA/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Uday80-tech/DSA/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0118-pascals-triangle](https://github.com/Uday80-tech/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Uday80-tech/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/Uday80-tech/DSA/tree/master/0169-majority-element) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Uday80-tech/DSA/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Uday80-tech/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Uday80-tech/DSA/tree/master/0242-valid-anagram) |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Uday80-tech/DSA/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0867-transpose-matrix](https://github.com/Uday80-tech/DSA/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/Uday80-tech/DSA/tree/master/1260-shift-2d-grid) |
 ## Queue
