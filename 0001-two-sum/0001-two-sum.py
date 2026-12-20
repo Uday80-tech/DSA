@@ -1,11 +1,19 @@
 class Solution(object):
     def twoSum(self, nums, target):
-        n = len(nums)
-        result = []
+        j = len(nums)
+        freq = {}
 
-        for i in range(n):
-            for j in range(n):
-                if i!=j and nums[i] + nums[j] == target:
-                    return [i,j]
+        for i in range(j):
+            more = target - nums[i]
+            if more in freq:
+                return [freq[more] , i]
+            else:
+                freq[nums[i]] = i
+
+        
+
+
+
+        
 
         
