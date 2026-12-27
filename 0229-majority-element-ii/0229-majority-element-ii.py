@@ -3,8 +3,8 @@ class Solution(object):
         ans = []
         count1 = 0
         count2 = 0
-        ele1  = float("-inf")
-        ele2 = float("-inf")
+        ele1  = None
+        ele2 = None
         n = len(nums)
 
         for i in range(0 ,n):
