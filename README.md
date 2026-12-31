@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Uday80-tech/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Uday80-tech/DSA/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/Uday80-tech/DSA/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/Uday80-tech/DSA/tree/master/0867-transpose-matrix) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/Uday80-tech/DSA/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/Uday80-tech/DSA/tree/master/0367-valid-perfect-square) |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Uday80-tech/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 ## Primality Test
 |  |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Uday80-tech/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Uday80-tech/DSA/tree/master/0169-majority-element) |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -277,4 +280,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Uday80-tech/DSA/tree/master/0075-sort-colors) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Uday80-tech/DSA/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
